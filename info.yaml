@@ -8,7 +8,7 @@ project:
   clock_hz:     15000000 #15 MHz
 
   # Two 128x8 SRAM macros (431.86 x 268.88 um each) placed side by side.
-  tiles: "3x4"
+  tiles: "4x2"
 
   top_module: "tt_um_QKCPU"
 
